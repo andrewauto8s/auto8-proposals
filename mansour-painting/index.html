@@ -141,7 +141,7 @@ nav.scroll a:hover,nav.scroll a:focus-visible{color:var(--ink);background:light-
       <div class="sys">
         <div class="tag">System one</div>
         <h3>GIA: Google, reviews and citations</h3>
-        <p>Our system that manages your Google Business Profile and local listings every month, so your reviews turn into rankings and calls.</p>
+        <p>Our system that manages your Google Business Profile, Local Services Ads and local listings every month, so your reviews turn into rankings and calls.</p>
         <ul id="gia"></ul>
         <div class="addon">
           <div class="tag">Included add on</div>
@@ -204,7 +204,7 @@ nav.scroll a:hover,nav.scroll a:focus-visible{color:var(--ink);background:light-
     <h2>Your investment</h2>
     <div class="price" style="margin-top:32px">
       <div class="amount">
-        <div class="ln"><span>GIA with website add on</span><b>$998/mo</b></div>
+        <div class="ln"><span>GIA with website and Local Services Ads</span><b>$998/mo</b></div>
         <div class="ln"><span>Meta ads management by ATTN Co.</span><b>$998/mo</b></div>
         <div class="n">$1,996<small> / month</small></div>
         <p>Website build, hosting, ongoing updates, GIA and full Meta ads management.</p>
@@ -212,7 +212,7 @@ nav.scroll a:hover,nav.scroll a:focus-visible{color:var(--ink);background:light-
         <div class="ln"><span>One time setup: Meta ads</span><b>$498</b></div>
         <p>Total due to start: $2,992, which covers both setups ($996) plus your first month ($1,996).</p>
         <a class="paybtn pay-btn" href="#" target="_blank" rel="noopener" style="display:none">Get started · $2,992 today</a>
-        <p class="spend">Ad spend is separate: your $100 a day budget is paid to Meta directly from your own ad account.</p>
+        <p class="spend">Ad spend is separate and paid from your own accounts: your $100 a day Meta budget goes to Meta, and your Local Services Ads budget goes to Google, which charges per lead.</p>
       </div>
       <div class="terms" id="terms"></div>
     </div>
@@ -302,6 +302,7 @@ document.getElementById('gia').innerHTML=li([
  ["Google profile optimized","Name, categories, services, service areas and photos set up to match your new website exactly."],
  ["Review management","After every finished job, your customer gets a text and email asking for a Google review, with follow up reminders. Every review gets a thoughtful reply that mentions the job and the town, which helps you rank for both."],
  ["Regular posts and media","Your project photos and videos posted to Google, Facebook, Instagram and more."],
+ ["Google Local Services Ads","We set up and run your Local Services Ads, the \"Google Guaranteed\" listings at the very top of search. We handle the verification (license, insurance and background checks), your services and service areas, lead disputes and budget, so you pay only for real leads."],
  ["Citations and directories","Your business listed consistently on BBB, Angi, Houzz, Apple, Bing and the rest."],
  ["AI search visibility","We track whether tools like ChatGPT and Google's AI answers recommend you, and improve it."],
  ["Monthly report","A simple report each month showing what we did and how your Google presence moved."]
@@ -335,7 +336,7 @@ const terms=[
 ];
 document.getElementById('terms').innerHTML=terms.map(t=>`<div class="term"><i>✓</i><div><b>${t[0]}</b><span>${t[1]}</span></div></div>`).join('');
 
-const need=["Invite us to your website and domain","Invite us to your Google Business Profile","Your logo files","Your best project photos and any before and afters","License number, insurance and years in business","Your warranty terms","Confirm the one business name to use everywhere","Which email addresses you want, like zach@ or office@","Add Auto8 and ATTN Co. as partners on your Meta business account","A photo of you and your crew"];
+const need=["Invite us to your website and domain","Invite us to your Google Business Profile","Your logo files","Your best project photos and any before and afters","License number, insurance and years in business","Your warranty terms","Owner background check for the Google Guaranteed badge (Google runs it free)","Confirm the one business name to use everywhere","Which email addresses you want, like zach@ or office@","Add Auto8 and ATTN Co. as partners on your Meta business account","A photo of you and your crew"];
 document.getElementById('need').innerHTML=need.map(n=>`<div>${n}</div>`).join('');
 }
 </script>
